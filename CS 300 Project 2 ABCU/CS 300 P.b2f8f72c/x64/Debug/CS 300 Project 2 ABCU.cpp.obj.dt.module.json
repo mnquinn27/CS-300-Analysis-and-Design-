@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CS 300 P.b2f8f72c\\x64\\Debug\\CS 300 Project 2 ABCU.obj",
+            "outputs": [
+                "CS 300 P.b2f8f72c\\x64\\Debug\\CS 300 Project 2 ABCU.cpp.obj.dt.module.json",
+                "CS 300 P.b2f8f72c\\x64\\Debug\\CS 300 Project 2 ABCU.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
